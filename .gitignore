@@ -2,3 +2,4 @@ inputs/
 examples/
 problems/
 __pycache__/
+.DS_Store
